@@ -1,10 +1,10 @@
-pipeline {
+ipeline {
     agent any
 
     environment {
         DOCKER_IMAGE = 'sonaldsilva/exp5'
         DOCKER_CREDENTIALS = 'dockerhub_credentials'
-      
+        DOCKER_CMD = '"C:\\Users\\pauld\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe"'
     }
 
     stages {
@@ -12,7 +12,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/Sonal2003-pixel/exp5.git'
+                    url: 'https://github.com/Sonal2003-pixel/experiment5.1.git'
             }
         }
 
